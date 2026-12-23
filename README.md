@@ -1,15 +1,13 @@
-# A-B-Test-Significance-Analysis
+# A-B-Test-Significance-Analysis: Python + BigQuery + Tableau
 Automated calculation of statistical significance for four conversion metrics across several A/B tests of an online store, in total and across segments (device, continent, channel, country), with an interactive Tableau dashboard built on the results.
 
-# A/B Test Significance Analysis: Python + BigQuery + Tableau
-
-Automated calculation of statistical significance for four conversion metrics across several A/B tests of an online store, in total and across segments (device, continent, channel, country), with an interactive Tableau dashboard built on the results.
 
 **Tableau dashboard:** [open on Tableau Public](https://public.tableau.com/views/ABTestSignificance_17979641580740/ABTestSignificance?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-**Notebook:** [`ab_test_significance.ipynb`](ab_test_significance.ipynb) (open in Google Colab)
+
+**Notebook:** [`ab_test_significance.ipynb`](https://colab.research.google.com/drive/1_WQhxKFBWSpy5yab_l7YnbMd92UOvYoM?usp=sharing) (open in Google Colab)
+
 **Results file:** [`data/ab_test_significance_results.csv`](data/ab_test_significance_results.csv)
 
-![Dashboard](images/ab_test_significance_dashboard.png)
 
 ---
 
