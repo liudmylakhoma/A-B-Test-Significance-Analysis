@@ -4,10 +4,11 @@ Automated calculation of statistical significance for four conversion metrics ac
 
 **Tableau dashboard:** [open on Tableau Public](https://public.tableau.com/views/ABTestSignificance_17979641580740/ABTestSignificance?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-**Notebook:** [`ab_test_significance.ipynb`](https://colab.research.google.com/drive/1_WQhxKFBWSpy5yab_l7YnbMd92UOvYoM?usp=sharing) (Google Colab)
+**Project link:** [Google Colab](https://colab.research.google.com/drive/1_WQhxKFBWSpy5yab_l7YnbMd92UOvYoM?usp=sharing)
 
 **Results file:** ab_test_significance_results.csv
 
+**Notebook Language:** Ukrainian
 
 ---
 
